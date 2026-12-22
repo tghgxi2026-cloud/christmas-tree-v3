@@ -1,9 +1,0 @@
-{
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/tghgxi2026-cloud/christmas-tree-v3@main/app-update/app-4.apk.b64",
-  "apkSha256": "a0b32f7812bd0234b67991bda25c43d67acd4db1018dcf0d6cead3d4d81fa22d",
-  "notes": "加入应用内更新 以后点检查更新就行",
-  "announcement": "",
-  "presetDays": []
-}
